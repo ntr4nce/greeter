@@ -7,6 +7,7 @@ internal class Program
     {
         string name = args.Length > 0 ? args[0] : "world";
         Console.WriteLine(Greet(name));
+        Console.WriteLine("Stoyan");
 
         // --- Maria: call your method below ---
 
