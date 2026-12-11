@@ -13,8 +13,7 @@ internal class Program
 
         // --- Ivan: call your method below ---
 
-        // --- Elena: call your method below ---
-
+        Console.WriteLine("sabri nigeer");
     }
 
     static string Greet(string name)
